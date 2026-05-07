@@ -1,0 +1,35 @@
+# pnpm 11 工作区配置
+# 文档: https://pnpm.io/11.x/workspace_yaml
+
+packages:
+  - "packages/*"
+
+# 允许构建的包（替代旧版 onlyBuiltDependencies 等设置）
+allowBuilds:
+  electron: false
+  "@native-stack/build:*": true
+
+# 注册表配置
+registries:
+  default: https://registry.npmjs.org/
+  "@my-org": https://npm.pkg.github.com/
+
+# 依赖提升配置
+publicHoistPattern:
+  - "*types*"
+  - "*eslint*"
+  - "*prettier*"
+
+# 保存版本前缀
+savePrefix: "^"
+
+# 悬空依赖处理
+useDependedConfigForCatalogs: true
+
+# 构建依赖隔离
+symlink: true
+
+# 仅使用安全的依赖来源
+onlyBuiltDependencies:
+  - "@biomejs/biome"
+  - typescript

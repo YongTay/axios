@@ -1,0 +1,21 @@
+{
+  "name": "@pnpm11-demo/root",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "pnpm 11 新特性演示项目",
+  "scripts": {
+    "build": "pnpm -r build",
+    "clean": "pnpm -r clean",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": "^11.0.0"
+  },
+  "packageManager": "pnpm@11.0.0",
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
