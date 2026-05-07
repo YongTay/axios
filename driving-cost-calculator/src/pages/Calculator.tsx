@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
-import { Calculator, Fuel, Car, Coins, Trash2 } from 'lucide-react';
+import { Calculator as CalculatorIcon, Fuel, Car, Coins, Trash2 } from 'lucide-react';
 import { useStore } from '../store/useStore';
 import { CalculationRecord, CalculationInput } from '../types';
 
-const Calculator: React.FC = () => {
+const CalculatorPage: React.FC = () => {
   const { fuelPresets, carPresets, addRecord } = useStore();
   
   const [input, setInput] = useState<CalculationInput>({
@@ -81,7 +81,7 @@ const Calculator: React.FC = () => {
       <div className="max-w-md mx-auto p-4">
         <div className="bg-white rounded-2xl shadow-sm p-6 mb-4">
           <h2 className="text-xl font-bold text-slate-800 mb-6 flex items-center gap-2">
-            <Calculator className="w-6 h-6 text-blue-600" />
+            <CalculatorIcon className="w-6 h-6 text-blue-600" />
             费用计算
           </h2>
 
@@ -241,7 +241,7 @@ const Calculator: React.FC = () => {
               onClick={handleCalculate}
               className="flex-1 py-3 px-4 rounded-xl font-medium bg-blue-600 text-white hover:bg-blue-700 shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2"
             >
-              <Calculator className="w-4 h-4" />
+              <CalculatorIcon className="w-4 h-4" />
               计算费用
             </button>
           </div>
@@ -298,4 +298,4 @@ const Calculator: React.FC = () => {
   );
 };
 
-export default Calculator;
+export default CalculatorPage;
